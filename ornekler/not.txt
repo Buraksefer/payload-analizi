@@ -1,0 +1,2 @@
+Bu zararsiz bir ornek metin dosyasidir.
+Payload analizi projesi.

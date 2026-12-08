@@ -1,0 +1,1 @@
+Cift uzanti ornegi: Windows'ta uzantilar gizliyse bu dosya 'fatura.pdf' gibi gorunur.

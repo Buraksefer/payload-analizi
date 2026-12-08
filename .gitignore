@@ -1,0 +1,9 @@
+# .NET derleme çıktıları
+merhaba_exe/bin/
+merhaba_exe/obj/
+merhaba_exe/bin_out/
+ornekler/merhaba.exe
+
+# Python
+__pycache__/
+*.pyc
